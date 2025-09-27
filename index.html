@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            margin-top: 20px;
+        }
+        .main-art {
+            margin: 20px auto;
+        }
+        .art-table {
+            margin: 0 auto;
+            width: 90%;
+            border-spacing: 30px;
+        }
+        .art-table td, .art-table th {
+            vertical-align: top;
+            text-align: center;
+        }
+        .nav-links {
+            margin: 20px;
+        }
+        .nav-links a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #007BFF;
+            font-weight: bold;
+        }
+        .art-info {
+            margin-top: 10px;
+        }
+        .button {
+            margin: 5px;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            background-color: #28a745;
+            color: white;
+            cursor: pointer;
+        }
+        .button.view {
+            background-color: #007BFF;
+        }
+        footer {
+            margin-top: 30px;
+            background-color: #ddd;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My Art Gallery</h1>
+    <h2>Here are some of my favourite pieces:</h2>
+
+    <div class="main-art">
+        <img src="https://images-cdn.ubuy.co.in/6357f08b45bc2f1fb8252e3e-tyed-art-24x48-inch-oil-paintings-on.jpg" alt="Main Art" width="700" height="400">
+    </div>
+
+    <table class="art-table">
+        <tr>
+            <th>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPakQzeDjukUfcyfR64me6tLdlXInxc0728Q&s" alt="Serigraph" width="300" height="200">
+                <div class="art-info">
+                    <p><strong>Serigraph</strong></p>
+                    <p>Price: ₹2,000</p>
+                    <button class="button">Add to Cart</button>
+                    <button class="button view" onclick="serigraph()">View Details</button>
+                </div>
+            </th>
+            <th>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8lAekQj-ZaziclpwSO7bO2oebvBzqq5ZjkA&s" alt="Oil Painting" width="300" height="200">
+                <div class="art-info">
+                    <p><strong>Oil Painting</strong></p>
+                    <p>Price: ₹3,500</p>
+                    <button class="button">Add to Cart</button>
+                    <button class="button view" onclick="oilpainting()">View Details</button>
+                </div>
+            </th>
+            <th>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSbnbB-oqBBPryndqpNgQd7bc1iMQq9Ox9Bg&s" alt="Folk Art" width="300" height="200">
+                <div class="art-info">
+                    <p><strong>Folk Art</strong></p>
+                    <p>Price: ₹1,800</p>
+                    <button class="button">Add to Cart</button>
+                    <button class="button view" onclick="folkart()">view Details</button>
+                </div>
+            </th>
+        </tr>
+    </table>
+
+    <div class="nav-links">
+        <button onclick="cart()">🛒 Cart</button>
+    <button onclick="aboutus()">📘 About Us</button>
+    </div>
+
+    <footer>
+        <p>📧 Contact us: <strong>@myartgallery</strong></p>
+        <p>📞 Phone: <strong>1234567890</strong></p>
+        <p>📩 Email: <strong>artgallery@gmail.com</strong></p>
+    </footer>
+
+
+
+
+    <script>
+    function serigraph(){
+        window.location.href="/serigraph";
+    }
+    
+    function oilpainting(){
+        window.location.href="/oilpainting";
+    }
+    function folkart(){
+        window.location.href="/folkart";
+    }
+    function cart(){
+        window.location.href="/cart";
+    }
+    function aboutus(){
+        window.location.href="/aboutus";
+    }
+</script>
+
+</body>
+
+
+</html>

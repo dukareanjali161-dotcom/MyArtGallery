@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serigraph - Art Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #fdfdfd;
+            text-align: center;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        .details {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .back-link {
+            margin-top: 20px;
+            display: inline-block;
+            text-decoration: none;
+            color: #007BFF;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="details">
+        <h1>Serigraph</h1>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPakQzeDjukUfcyfR64me6tLdlXInxc0728Q&s" alt="Serigraph Painting">
+        <p><strong>Price:</strong> ₹2,000</p>
+        <p>This vibrant Serigraph painting is a fine art print made using a screen printing technique. Known for its bold colors and crisp edges, this piece adds a contemporary touch to any space.</p>
+        <button onclick="back()">← Back to Gallery</button>
+    </div>
+
+</body>
+<script>
+    function back() {
+        window.location.href = "/back";
+    }
+</script>
+</html>

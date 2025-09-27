@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folk Art - Art Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #fdfdfd;
+            text-align: center;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        .details {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .back-link {
+            margin-top: 20px;
+            display: inline-block;
+            text-decoration: none;
+            color: #007BFF;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="details">
+        <h1>Folk Art</h1>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSbnbB-oqBBPryndqpNgQd7bc1iMQq9Ox9Bg&s" alt="Folk Art Painting">
+        <p><strong>Price:</strong> ₹1,800</p>
+        <p>This folk art piece is inspired by traditional Indian village art. It reflects cultural heritage and storytelling through intricate patterns, earthy tones, and symbolic figures.</p>
+        <button onclick="back()">← Back to Gallery</button>
+    </div>
+
+</body>
+<script>
+    function back() {
+        window.location.href = "/back";
+    }
+</script>
+</html>
